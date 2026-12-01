@@ -1,0 +1,16 @@
+# Ignore exam PDFs, R scripts, and extra notebooks
+*.pdf
+*.R
+*.ipynb
+!asos_phantom_revenue.ipynb
+
+# Ignore local datasets
+*.csv
+Cleaned product&regional data/
+Min max normalisation/
+
+# Ignore environment and OS clutter
+.venv/
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
